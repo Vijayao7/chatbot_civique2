@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:00:31+00:00",
+  "generated_at": "2026-11-30T13:48:10+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -568,18 +568,6 @@
       "_row": 94
     },
     {
-      "id_session": "SES_NEVERS_20261204_1DF799B1",
-      "code_centre": "NEVERS",
-      "region": "Bourgogne",
-      "ville": "Nevers",
-      "date_session": "2026-12-04",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMU5BMzNJTE1ZVzJROEVXWkVTTEtTTjEzUyQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 95
-    },
-    {
       "id_session": "SES_NEVERS_20261215_E5CC4657",
       "code_centre": "NEVERS",
       "region": "Bourgogne",
@@ -589,7 +577,7 @@
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMU5BMzNJTE1ZVzJROEVXWkVTTEtTTjEzUyQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 96
+      "_row": 95
     },
     {
       "id_session": "SES_NEVERS_20270309_C3BBB398",
@@ -597,6 +585,18 @@
       "region": "Bourgogne",
       "ville": "Nevers",
       "date_session": "2027-03-09",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMU5BMzNJTE1ZVzJROEVXWkVTTEtTTjEzUyQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 96
+    },
+    {
+      "id_session": "SES_NEVERS_20270608_4C67CCA9",
+      "code_centre": "NEVERS",
+      "region": "Bourgogne",
+      "ville": "Nevers",
+      "date_session": "2027-06-08",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMU5BMzNJTE1ZVzJROEVXWkVTTEtTTjEzUyQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
