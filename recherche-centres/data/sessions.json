@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:48:10+00:00",
+  "generated_at": "2026-12-01T21:12:43+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -664,18 +664,6 @@
       "_row": 102
     },
     {
-      "id_session": "SES_BESANCON_20261202_231DBDC6",
-      "code_centre": "BESANCON",
-      "region": "Franche-Comté",
-      "ville": "Besançon",
-      "date_session": "2026-12-02",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 103
-    },
-    {
       "id_session": "SES_BESANCON_20261209_1FB1B6C1",
       "code_centre": "BESANCON",
       "region": "Franche-Comté",
@@ -685,7 +673,7 @@
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 104
+      "_row": 103
     },
     {
       "id_session": "SES_BESANCON_20261215_3F82231A",
@@ -693,6 +681,18 @@
       "region": "Franche-Comté",
       "ville": "Besançon",
       "date_session": "2026-12-15",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 104
+    },
+    {
+      "id_session": "SES_BESANCON_20261222_2ECFC7F5",
+      "code_centre": "BESANCON",
+      "region": "Franche-Comté",
+      "ville": "Besançon",
+      "date_session": "2026-12-22",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -736,18 +736,6 @@
       "_row": 108
     },
     {
-      "id_session": "SES_MONTBELIARD_20261202_3B6A76D3",
-      "code_centre": "MONTBELIARD",
-      "region": "Franche-Comté",
-      "ville": "Montbéliard",
-      "date_session": "2026-12-02",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 109
-    },
-    {
       "id_session": "SES_MONTBELIARD_20270126_54A7015C",
       "code_centre": "MONTBELIARD",
       "region": "Franche-Comté",
@@ -757,7 +745,7 @@
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 110
+      "_row": 109
     },
     {
       "id_session": "SES_MONTBELIARD_20270218_0C55C534",
@@ -765,6 +753,18 @@
       "region": "Franche-Comté",
       "ville": "Montbéliard",
       "date_session": "2027-02-18",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 110
+    },
+    {
+      "id_session": "SES_MONTBELIARD_20270324_96363DA4",
+      "code_centre": "MONTBELIARD",
+      "region": "Franche-Comté",
+      "ville": "Montbéliard",
+      "date_session": "2027-03-24",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -808,18 +808,6 @@
       "_row": 114
     },
     {
-      "id_session": "SES_MULHOUSE_20261207_C1534726",
-      "code_centre": "MULHOUSE",
-      "region": "Grand Est",
-      "ville": "Mulhouse",
-      "date_session": "2026-12-07",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 115
-    },
-    {
       "id_session": "SES_MULHOUSE_20270112_D856AE0B",
       "code_centre": "MULHOUSE",
       "region": "Grand Est",
@@ -829,7 +817,7 @@
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 116
+      "_row": 115
     },
     {
       "id_session": "SES_MULHOUSE_20270128_D808DA4E",
@@ -837,6 +825,18 @@
       "region": "Grand Est",
       "ville": "Mulhouse",
       "date_session": "2027-01-28",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 116
+    },
+    {
+      "id_session": "SES_MULHOUSE_20270210_C0825834",
+      "code_centre": "MULHOUSE",
+      "region": "Grand Est",
+      "ville": "Mulhouse",
+      "date_session": "2027-02-10",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
