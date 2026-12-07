@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:00:03+00:00",
+  "generated_at": "2026-12-07T13:35:14+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -652,18 +652,6 @@
       "_row": 101
     },
     {
-      "id_session": "SES_BESANCON_20261209_1FB1B6C1",
-      "code_centre": "BESANCON",
-      "region": "Franche-Comté",
-      "ville": "Besançon",
-      "date_session": "2026-12-09",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 102
-    },
-    {
       "id_session": "SES_BESANCON_20261215_3F82231A",
       "code_centre": "BESANCON",
       "region": "Franche-Comté",
@@ -673,7 +661,7 @@
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 103
+      "_row": 102
     },
     {
       "id_session": "SES_BESANCON_20261222_2ECFC7F5",
@@ -681,6 +669,18 @@
       "region": "Franche-Comté",
       "ville": "Besançon",
       "date_session": "2026-12-22",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 103
+    },
+    {
+      "id_session": "SES_BESANCON_20270106_C06CCFDF",
+      "code_centre": "BESANCON",
+      "region": "Franche-Comté",
+      "ville": "Besançon",
+      "date_session": "2027-01-06",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
