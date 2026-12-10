@@ -1,5 +1,5 @@
 <!-- Module généré automatiquement : Passer examen -->
-<!-- Date : 2026-12-09T16:51:50+00:00 -->
+<!-- Date : 2026-12-10T18:20:58+00:00 -->
 
 ## SCR_PASS_CITY_ANNECY
 ### 📍 Annecy (74)
@@ -62,7 +62,6 @@
 
 #### 📅 Prochaines sessions disponibles
 
-- 16 décembre 2026
 - 17 mars 2027
 - 16 juin 2027
 
