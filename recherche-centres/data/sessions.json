@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:51:58+00:00",
+  "generated_at": "2026-12-14T19:26:08+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -640,11 +640,11 @@
       "_row": 100
     },
     {
-      "id_session": "SES_BESANCON_20261215_3F82231A",
+      "id_session": "SES_BESANCON_20270106_C06CCFDF",
       "code_centre": "BESANCON",
       "region": "Franche-Comté",
       "ville": "Besançon",
-      "date_session": "2026-12-15",
+      "date_session": "2027-01-06",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -652,11 +652,11 @@
       "_row": 101
     },
     {
-      "id_session": "SES_BESANCON_20261222_2ECFC7F5",
+      "id_session": "SES_BESANCON_20270120_F1F6ABD0",
       "code_centre": "BESANCON",
       "region": "Franche-Comté",
       "ville": "Besançon",
-      "date_session": "2026-12-22",
+      "date_session": "2027-01-20",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -664,11 +664,11 @@
       "_row": 102
     },
     {
-      "id_session": "SES_BESANCON_20270106_C06CCFDF",
+      "id_session": "SES_BESANCON_20270203_D40A8DFB",
       "code_centre": "BESANCON",
       "region": "Franche-Comté",
       "ville": "Besançon",
-      "date_session": "2027-01-06",
+      "date_session": "2027-02-03",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/Pages/ResponsePage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNUo5SUNJN1o2MjVKOEtFVUxPVU9LSElDWCQlQCN0PWcu",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -820,18 +820,6 @@
       "_row": 115
     },
     {
-      "id_session": "SES_REIMS_20270120_A248C1E9",
-      "code_centre": "REIMS",
-      "region": "Grand Est",
-      "ville": "Reims",
-      "date_session": "2027-01-20",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 116
-    },
-    {
       "id_session": "SES_REIMS_20270203_A3C69512",
       "code_centre": "REIMS",
       "region": "Grand Est",
@@ -841,7 +829,7 @@
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 117
+      "_row": 116
     },
     {
       "id_session": "SES_REIMS_20270224_31503898",
@@ -849,6 +837,18 @@
       "region": "Grand Est",
       "ville": "Reims",
       "date_session": "2027-02-24",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 117
+    },
+    {
+      "id_session": "SES_REIMS_20270303_BBB3918F",
+      "code_centre": "REIMS",
+      "region": "Grand Est",
+      "ville": "Reims",
+      "date_session": "2027-03-03",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
