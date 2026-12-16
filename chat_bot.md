@@ -772652,7 +772652,7 @@ Le travail non déclaré, aussi appelé travail dissimulé, est interdit par la 
 <!-- Début du fichier source : modules/07_passer_examen.md -->
 
 <!-- Module généré automatiquement : Passer examen -->
-<!-- Date : 2026-12-15T23:14:34+00:00 -->
+<!-- Date : 2026-12-16T14:28:46+00:00 -->
 
 ## SCR_PASS_CITY_ANNECY
 ### 📍 Annecy (74)
@@ -772973,7 +772973,6 @@ Le travail non déclaré, aussi appelé travail dissimulé, est interdit par la 
 
 #### 📅 Prochaines sessions disponibles
 
-- 15 décembre 2026
 - 31 mars 2027
 - 30 juin 2027
 
@@ -773050,7 +773049,6 @@ Le travail non déclaré, aussi appelé travail dissimulé, est interdit par la 
 
 #### 📅 Prochaines sessions disponibles
 
-- 15 décembre 2026
 - 9 mars 2027
 - 8 juin 2027
 
