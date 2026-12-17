@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:28:46+00:00",
+  "generated_at": "2026-12-17T09:56:42+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -400,18 +400,6 @@
       "_row": 80
     },
     {
-      "id_session": "SES_VICHY_20261216_40C9C57F",
-      "code_centre": "VICHY",
-      "region": "Auvergne",
-      "ville": "Vichy",
-      "date_session": "2026-12-16",
-      "statut": "À venir",
-      "lien_forms": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChURjEzQVlJWjdUMlFXODhXN1pPR0JGN1RDWCQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 81
-    },
-    {
       "id_session": "SES_VICHY_20270127_2842E9DC",
       "code_centre": "VICHY",
       "region": "Auvergne",
@@ -421,7 +409,7 @@
       "lien_forms": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChURjEzQVlJWjdUMlFXODhXN1pPR0JGN1RDWCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 82
+      "_row": 81
     },
     {
       "id_session": "SES_VICHY_20270224_36BA085B",
@@ -429,6 +417,18 @@
       "region": "Auvergne",
       "ville": "Vichy",
       "date_session": "2027-02-24",
+      "statut": "À venir",
+      "lien_forms": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChURjEzQVlJWjdUMlFXODhXN1pPR0JGN1RDWCQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 82
+    },
+    {
+      "id_session": "SES_VICHY_20270324_61E10253",
+      "code_centre": "VICHY",
+      "region": "Auvergne",
+      "ville": "Vichy",
+      "date_session": "2027-03-24",
       "statut": "À venir",
       "lien_forms": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChURjEzQVlJWjdUMlFXODhXN1pPR0JGN1RDWCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
@@ -976,18 +976,6 @@
       "_row": 128
     },
     {
-      "id_session": "SES_ANNEMASSE_20261216_A7291689",
-      "code_centre": "ANNEMASSE",
-      "region": "Rhône-Alpes",
-      "ville": "Annemasse",
-      "date_session": "2026-12-16",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMFVWWUZUWDBIV1FOT0xTTU5LTUdKVVlPQiQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 129
-    },
-    {
       "id_session": "SES_ANNEMASSE_20270113_2B080B3F",
       "code_centre": "ANNEMASSE",
       "region": "Rhône-Alpes",
@@ -997,7 +985,7 @@
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMFVWWUZUWDBIV1FOT0xTTU5LTUdKVVlPQiQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 130
+      "_row": 129
     },
     {
       "id_session": "SES_ANNEMASSE_20270210_78B098E0",
@@ -1005,6 +993,18 @@
       "region": "Rhône-Alpes",
       "ville": "Annemasse",
       "date_session": "2027-02-10",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMFVWWUZUWDBIV1FOT0xTTU5LTUdKVVlPQiQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 130
+    },
+    {
+      "id_session": "SES_ANNEMASSE_20270310_538A73F4",
+      "code_centre": "ANNEMASSE",
+      "region": "Rhône-Alpes",
+      "ville": "Annemasse",
+      "date_session": "2027-03-10",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUMFVWWUZUWDBIV1FOT0xTTU5LTUdKVVlPQiQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
