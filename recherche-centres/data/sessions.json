@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:20:06+00:00",
+  "generated_at": "2026-12-23T10:11:53+00:00",
   "centres": [
     {
       "code_region": "AUVERGNE",
@@ -724,18 +724,6 @@
       "_row": 107
     },
     {
-      "id_session": "SES_CHAUMONT_20270120_3247B894",
-      "code_centre": "CHAUMONT",
-      "region": "Grand Est",
-      "ville": "Chaumont",
-      "date_session": "2027-01-20",
-      "statut": "À venir",
-      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
-      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
-      "actif": "Oui",
-      "_row": 108
-    },
-    {
       "id_session": "SES_CHAUMONT_20270317_A24E78D2",
       "code_centre": "CHAUMONT",
       "region": "Grand Est",
@@ -745,7 +733,7 @@
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
       "actif": "Oui",
-      "_row": 109
+      "_row": 108
     },
     {
       "id_session": "SES_CHAUMONT_20270526_D4393F89",
@@ -753,6 +741,18 @@
       "region": "Grand Est",
       "ville": "Chaumont",
       "date_session": "2027-05-26",
+      "statut": "À venir",
+      "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
+      "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
+      "actif": "Oui",
+      "_row": 109
+    },
+    {
+      "id_session": "SES_CHAUMONT_20270721_514DF1FB",
+      "code_centre": "CHAUMONT",
+      "region": "Grand Est",
+      "ville": "Chaumont",
+      "date_session": "2027-07-21",
       "statut": "À venir",
       "lien_forms": "https://forms.office.com/pages/responsepage.aspx?id=Cf5pfw3SOUOtLY5q0AbYj15YUUzJ44lEjv9UrEuppChUNlpSVzg1VkxHUlhNVDFBQTk4N0pNUkU1WCQlQCN0PWcu&route=shorturl",
       "source": "Site FRATE : https://frateformation.net/formation/examen-civique/",
